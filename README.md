@@ -62,7 +62,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=toy-s
 ## Questions
 
 **Does the contact form send enquiries?**  
-No. The form posts to # and no script handles it, so it sends nothing and shows no thank-you line. Connect Formspree or Netlify Forms, or delete the form and keep the phone and email links. Name, email and message are required fields.
+No. The form posts to # and no script handles it, so it sends nothing and shows no thank-you line. Connect Formspree or Netlify Forms, or delete the form and keep the phone and email links. Name, email and message are required fields. For agents, the repository's nextjs folder offers a [Next.js template for AI agents](https://8b.com/templates/nextjs-for-ai-agents/) of this shop, with its own AGENTS.md.
 
 **Can I get a site like this without editing code?**  
 Not this exact file. [8B's AI website builder](https://8b.com/) designs a new site from a one-sentence description, in its own design. Designing and restyling are free. Publishing with hosting and SSL, HTML export and AI edits in chat are on Pro at $9 a month billed yearly. It also runs inside Claude and ChatGPT.
@@ -78,6 +78,15 @@ Choose it for a shop that sells toys and also offers services around them. It is
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, map, phone, email, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/toy-store-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 
